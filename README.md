@@ -13,8 +13,8 @@ Dans ce cours, vous apprendrez :
 2. Comment exécuter le modèle
 3. Déterminer les points d'équilibre du modèle et leur stabilité
 4. Comment calculer le plus grand exposant de Lyapunov d'un modèle, et le lien avec sa prévisibilité
-5. Comment calculer le spectre complet des exposants de Lyapunov
-
+5. Comment implémenter un filtre de Kalman étendu
+   
 En outre, le cours se clôture sur l'étude d'un modèle plus avancé, intégrant un couplage entre l'atmosphère et l'océan.
 
 
@@ -67,13 +67,11 @@ Ce [deuxième notebook](./Cours%20PHYS-F-450%20--%20Notebook%201%20-%20Les%20%C3
 
 ### Notebook 2 - Calcul du plus grand exposant de Lyapunov
 
-Ce [troisième notebook]() voit l'introduction du plus grand exposant de Lyapunov et de son calcul.
+Ce [troisième notebook](./Cours%20PHYS-F-450%20--%20Notebook%202%20-%20Calcul%20du%20plus%20grand%20exposant%20de%20Lyapunov.ipynb) voit l'introduction du plus grand exposant de Lyapunov et de son calcul.
 
-**Ce notebook n'est pas encore disponible pour le moment.**
+### Notebook 3 - Implémentation d'un filtre de Kalman étendu
 
-### Notebook 3 - Introduction au modèle MAOOAM
-
-Dans ce [quatrième notebook](), le modèle couplé océan-atmosphère MAOOAM est introduit, ainsi que le calcul de spectres de puissance, et de spectre des exposants de Lyapunov.
+Dans ce [quatrième notebook](), ...
 
 **Ce notebook n'est pas encore disponible pour le moment.**
 
