@@ -71,6 +71,6 @@ Ce [troisième notebook](./Cours%20PHYS-F-450%20--%20Notebook%202%20-%20Calcul%2
 
 ### Notebook 3 - Implémentation d'un filtre de Kalman étendu
 
-Dans ce [quatrième notebook](./Cours%20PHYS-F-450%20--%20Notebook%203%20-%20Impl%C3%A9mentation%20d%27un%20filtre%20de%20Kalman%20%C3%A9tendu.ipynb), un filte de Kalman étendu est développé et tester, lors d'une expérience jumelle avec le modèle.
+Dans ce [quatrième notebook](./Cours%20PHYS-F-450%20--%20Notebook%203%20-%20Impl%C3%A9mentation%20d%27un%20filtre%20de%20Kalman%20%C3%A9tendu.ipynb), un filtre de Kalman étendu est développé et testé, lors d'une expérience jumelle avec le modèle.
 
 
