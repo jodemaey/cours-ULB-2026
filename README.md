@@ -15,7 +15,7 @@ Dans ce cours, vous apprendrez :
 4. Comment calculer le plus grand exposant de Lyapunov d'un modèle, et le lien avec sa prévisibilité
 5. Comment implémenter un filtre de Kalman étendu
    
-En outre, le cours se clôture sur l'étude d'un modèle plus avancé, intégrant un couplage entre l'atmosphère et l'océan.
+
 
 
 ## Installation requise
